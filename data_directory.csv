@@ -1,0 +1,13 @@
+,Column Name,Data Type,Description
+Customer Name,Customer Name,object,Name of the customer
+State,State,object,State where sale occurred
+Product,Product,object,Product sold
+Units Sold,Units Sold,float64,Number of units sold
+Unit Price,Unit Price,float64,Price per unit
+Total Sale,Total Sale,float64,Total revenue from transaction
+Sale Date,Sale Date,datetime64[ns],Date of sale
+Sales Channel,Sales Channel,object,Sales medium/channel
+Order ID,Order ID,object,Unique order identifier
+Year,Year,int32,Year extracted from Sale Date
+month,month,int32,Month extracted from Sale Date
+date,date,int32,Day extracted from Sale Date
